@@ -1,5 +1,3 @@
-Welcome to the fbcmd4j wiki!
-
 # Welcome to the fbcmd4j wiki!
 ***
 ## Acerca de fbcmd4j
