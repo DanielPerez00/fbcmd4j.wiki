@@ -8,7 +8,7 @@ Fbcmd4j es una aplicacion en consola de linea de comando que  permite realizar d
 * Publicar un link en el Wall
 
 ## Proyecto
-![Diagrama de Flujo](https://drive.google.com/file/d/1-NkNVJ6RMRxLNuD74PhdT3sgPpoAZmbE/view)
+![Diagrama de Flujo](https://photos.app.goo.gl/Q6d4BkxpnEipY2nS9)
 
 ## Guias
 
