@@ -24,14 +24,24 @@ Fbcmd4j es una aplicación en consola de linea de comando que  permite realizar 
 2. Ejecutar el comando `git clone https://github.com/DanielPerez00/fbcmd4j`
 3. Ejecutar el comando `gradle build`
 4. Elegir la opción de lo que deseas hacer 
-5. Salir de la aplicacion 
+5. Salir de la aplicación 
 
 ***
 ### Instalación de Gradle
 1. Descargar Gradle de la liga `https://gradle.org/install/`
-2. 
+2. Crear una carpeta de Gradle
+![1](https://github.com/DanielPerez00/fbcmd4j/blob/develop/1.png)
+3. Extraer las archivos del comprimido .rar y los pasamos a la carpeta que creamos
+![2](https://github.com/DanielPerez00/fbcmd4j/blob/develop/2.png)
+4. En las propiedades del equipo, se selecciona la configuración avanzada para acceder a las variables de entorno 
+![3](https://github.com/DanielPerez00/fbcmd4j/blob/develop/3.png)
+5. Se copia la dirección de la carpeta .bin en los dos PATH, creando variables de entorno
+![4](https://github.com/DanielPerez00/fbcmd4j/blob/develop/4.png)
+6. Ejecutamos el comando en el consola `gradle -v` para verificar la correcta configuración
+![5](https://github.com/DanielPerez00/fbcmd4j/blob/develop/5.png)
 
 ### Instalación de GitHub
-1. Descargar GitHub de la liga  `LINK`
+1. Descargar GitHub de la liga  `https://git-scm.com/downloads`
+2. Configurado de acuerdo a tu preferencia.
 
 
