@@ -28,7 +28,8 @@ Fbcmd4j es una aplicación en consola de linea de comando que  permite realizar 
 
 ***
 ### Instalación de Gradle
-1. Descargar Gradle de la liga `LINK`
+1. Descargar Gradle de la liga `https://gradle.org/install/`
+2. 
 
 ### Instalación de GitHub
 1. Descargar GitHub de la liga  `LINK`
